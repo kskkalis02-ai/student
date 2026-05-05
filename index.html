@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to the Student Study Website</h1>
+        
+        <div id="auth-forms">
+            <div id="login-form">
+                <h2>Login</h2>
+                <form action="/api/login" method="POST">
+                    <label for="login-email">Email:</label>
+                    <input type="email" id="login-email" name="email" required>
+                    
+                    <label for="login-password">Password:</label>
+                    <input type="password" id="login-password" name="password" required>
+                    
+                    <button type="submit">Login</button>
+                </form>
+                <p>Don't have an account? <a href="#register">Register here</a></p>
+            </div>
+
+            <div id="register-form">
+                <h2>Register</h2>
+                <form action="/api/register" method="POST">
+                    <label for="register-email">Email:</label>
+                    <input type="email" id="register-email" name="email" required>
+                    
+                    <label for="register-password">Password:</label>
+                    <input type="password" id="register-password" name="password" required>
+                    
+                    <button type="submit">Register</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="upload-section">
+            <h2>Upload Files</h2>
+            <form action="/api/upload" method="POST" enctype="multipart/form-data">
+                <label for="file-upload">Choose files:</label>
+                <input type="file" id="file-upload" name="files" multiple required>
+                
+                <button type="submit">Upload</button>
+            </form>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
